@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/background">
+        <file>back.jpg</file>
+        <file>karpuz.png</file>
+        <file>kesik_karpuz.png</file>
+        <file>baslangic_background.jpg</file>
+    </qresource>
+</RCC>
